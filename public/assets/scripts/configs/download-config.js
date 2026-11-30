@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 11/29/2026, 10:05:53 AM
+// 最后更新时间: 11/30/2026, 10:56:45 AM
 
 const downloadLinks = {
     "v2box": {
@@ -83,10 +83,10 @@ const downloadLinks = {
     },
     "flclash": {
         "version": "v0.9.5",
-        "windows": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-amd64-setup.exe",
-        "mac": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-amd64.dmg",
-        "linux": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.rpm",
-        "android": "https://github.com/Vialibrex/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-amd64.apk",
+        "windows": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-windows-amd64-setup.exe",
+        "mac": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-macos-amd64.dmg",
+        "linux": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-0.9.5-linux-amd64.rpm",
+        "android": "https://github.com/concord-net/FlClash/releases/download/v0.9.5/FlClash-dev-0.9.5-android-amd64.apk",
         "github": "https://github.com/chen08209/FlClash"
     },
     "nekobox": {
