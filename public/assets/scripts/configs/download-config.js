@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/8/2026, 1:00:22 PM
+// 最后更新时间: 12/9/2026, 2:08:01 PM
 
 const downloadLinks = {
     "v2box": {
@@ -60,8 +60,8 @@ const downloadLinks = {
         "github": "https://github.com/MetaCubeX/ClashMetaForAndroid"
     },
     "surfboard": {
-        "version": "v2.36.1",
-        "android": "https://github.com/getsurfboard/surfboard/releases/download/mobile-2.36.1/mobile-universal-release.apk",
+        "version": "v2.37.0",
+        "android": "https://github.com/getsurfboard/surfboard/releases/download/mobile-2.37.0/mobile-universal-release.apk",
         "github": "https://github.com/getsurfboard/surfboard"
     },
     "v2rayn": {
