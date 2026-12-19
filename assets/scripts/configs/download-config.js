@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/18/2026, 7:57:19 AM
+// 最后更新时间: 12/19/2026, 7:40:37 AM
 
 const downloadLinks = {
     "v2box": {
@@ -24,21 +24,16 @@ const downloadLinks = {
         "ios": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197"
     },
     "singbox": {
-        "version": "v1.14.9",
-        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box-1.14.9-windows-amd64.zip",
-        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFM-1.14.9-Universal.pkg",
-        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_linux_amd64.deb",
-        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.9/SFA-1.14.9-universal.apk",
+        "version": "v1.14.10",
+        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-amd64.zip",
+        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFM-1.14.10-Universal.pkg",
+        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_amd64.deb",
+        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-universal.apk",
         "github": "https://github.com/SagerNet/sing-box"
     },
     "hiddify": {
-        "version": "v5.9.15",
-        "windows": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.Msix",
-        "mac": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS-Installer.pkg",
-        "linux": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-x64.rpm",
-        "android": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-universal.apk",
-        "ios": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
-        "github": "https://github.com/hiddify/hiddify-app"
+        "version": "N/A",
+        "ios": "https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532"
     },
     "clash verge": {
         "version": "v2.6.0",
@@ -80,25 +75,6 @@ const downloadLinks = {
         "version": "v1.29.0",
         "windows": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.29.0/GUI.for.SingBox-windows-amd64.zip",
         "github": "https://github.com/GUI-for-Cores/GUI.for.SingBox"
-    },
-    "flclash": {
-        "version": "v0.9.6",
-        "windows": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-setup.exe",
-        "mac": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-amd64.dmg",
-        "linux": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.rpm",
-        "android": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-amd64.apk",
-        "github": "https://github.com/chen08209/FlClash"
-    },
-    "nekobox": {
-        "version": "v1.4.2",
-        "android": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-arm64-v8a.apk",
-        "github": "https://github.com/MatsuriDayo/NekoBoxForAndroid"
-    },
-    "v2rayu": {
-        "version": "v5.4.1",
-        "windows": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-dSYM.zip",
-        "mac": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-64.dmg",
-        "github": "https://github.com/yanue/V2rayU"
     }
 };
 
