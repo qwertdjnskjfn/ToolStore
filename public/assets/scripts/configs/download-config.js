@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/19/2026, 7:40:37 AM
+// 最后更新时间: 12/20/2026, 7:30:46 AM
 
 const downloadLinks = {
     "v2box": {
@@ -32,8 +32,13 @@ const downloadLinks = {
         "github": "https://github.com/SagerNet/sing-box"
     },
     "hiddify": {
-        "version": "N/A",
-        "ios": "https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532"
+        "version": "v5.9.15",
+        "windows": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Windows-Setup-x64.Msix",
+        "mac": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-MacOS-Installer.pkg",
+        "linux": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-rpm-x64.rpm",
+        "android": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-universal.apk",
+        "ios": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-iOS.ipa",
+        "github": "https://github.com/hiddify/hiddify-app"
     },
     "clash verge": {
         "version": "v2.6.0",
@@ -75,6 +80,25 @@ const downloadLinks = {
         "version": "v1.29.0",
         "windows": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.29.0/GUI.for.SingBox-windows-amd64.zip",
         "github": "https://github.com/GUI-for-Cores/GUI.for.SingBox"
+    },
+    "flclash": {
+        "version": "v0.9.6",
+        "windows": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-setup.exe",
+        "mac": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-macos-amd64.dmg",
+        "linux": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-linux-amd64.rpm",
+        "android": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-amd64.apk",
+        "github": "https://github.com/chen08209/FlClash"
+    },
+    "nekobox": {
+        "version": "v1.4.2",
+        "android": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-arm64-v8a.apk",
+        "github": "https://github.com/MatsuriDayo/NekoBoxForAndroid"
+    },
+    "v2rayu": {
+        "version": "v5.4.1",
+        "windows": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-dSYM.zip",
+        "mac": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-64.dmg",
+        "github": "https://github.com/yanue/V2rayU"
     }
 };
 
