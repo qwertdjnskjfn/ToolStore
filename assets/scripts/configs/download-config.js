@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/21/2026, 8:40:59 AM
+// 最后更新时间: 12/23/2026, 8:36:12 AM
 
 const downloadLinks = {
     "v2box": {
@@ -60,8 +60,8 @@ const downloadLinks = {
         "github": "https://github.com/MetaCubeX/ClashMetaForAndroid"
     },
     "surfboard": {
-        "version": "v2.37.0",
-        "android": "https://github.com/getsurfboard/surfboard/releases/download/mobile-2.37.0/mobile-universal-release.apk",
+        "version": "v2.38.0",
+        "android": "https://github.com/getsurfboard/surfboard/releases/download/mobile-2.38.0/mobile-universal-release.apk",
         "github": "https://github.com/getsurfboard/surfboard"
     },
     "v2rayn": {
@@ -95,9 +95,9 @@ const downloadLinks = {
         "github": "https://github.com/MatsuriDayo/NekoBoxForAndroid"
     },
     "v2rayu": {
-        "version": "v5.4.1",
-        "windows": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-dSYM.zip",
-        "mac": "https://github.com/yanue/V2rayU/releases/download/v5.4.1/V2rayU-64.dmg",
+        "version": "v5.4.2",
+        "windows": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-dSYM.zip",
+        "mac": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-64.dmg",
         "github": "https://github.com/yanue/V2rayU"
     }
 };
