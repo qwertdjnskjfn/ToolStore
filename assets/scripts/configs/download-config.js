@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 1/1/2027, 9:33:51 AM
+// 最后更新时间: 1/2/2027, 8:57:16 AM
 
 const downloadLinks = {
     "v2box": {
@@ -24,12 +24,81 @@ const downloadLinks = {
         "ios": "https://apps.apple.com/us/app/oneclick-safe-easy-fast/id1545555197"
     },
     "singbox": {
-        "version": "N/A",
-        "ios": "https://apps.apple.com/us/app/sing-box-vt/id6673731168"
+        "version": "v1.14.13",
+        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-amd64.zip",
+        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFM-1.14.13-Universal.pkg",
+        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_amd64.deb",
+        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-universal.apk",
+        "github": "https://github.com/SagerNet/sing-box"
     },
     "hiddify": {
-        "version": "N/A",
-        "ios": "https://apps.apple.com/us/app/hiddify-proxy-vpn/id6596777532"
+        "version": "v6.5.0",
+        "windows": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Windows-Setup-x64.Msix",
+        "mac": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-MacOS-Installer.pkg",
+        "linux": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-rpm-x64.rpm",
+        "android": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-Android-universal.apk",
+        "ios": "https://github.com/hiddify/hiddify-app/releases/download/v6.5.0/Hiddify-iOS.ipa",
+        "github": "https://github.com/hiddify/hiddify-app"
+    },
+    "clash verge": {
+        "version": "v2.6.0",
+        "windows": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64_fixed_webview2-setup.exe",
+        "mac": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.dmg",
+        "linux": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.6.0/Clash.Verge_2.6.0_x64.app.tar.gz",
+        "github": "https://github.com/clash-verge-rev/clash-verge-rev"
+    },
+    "mihomo party": {
+        "version": "v2.0.6",
+        "windows": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-windows-2.0.6-x64-setup.exe.sha256",
+        "mac": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-macos-2.0.6-x64.pkg.sha256",
+        "linux": "https://github.com/mihomo-party-org/clash-party/releases/download/v2.0.6/mihomo-party-linux-2.0.6-x64.tar.gz.sha256",
+        "github": "https://github.com/mihomo-party-org/mihomo-party"
+    },
+    "clashmeta": {
+        "version": "v2.11.39",
+        "android": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-universal-release.apk",
+        "github": "https://github.com/MetaCubeX/ClashMetaForAndroid"
+    },
+    "surfboard": {
+        "version": "v2.38.2",
+        "android": "https://github.com/getsurfboard/surfboard/releases/download/mobile-2.38.2/mobile-universal-release.apk",
+        "github": "https://github.com/getsurfboard/surfboard"
+    },
+    "v2rayn": {
+        "version": "v7.25.6",
+        "windows": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.zip",
+        "mac": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-macos-64.dmg",
+        "linux": "https://github.com/2dust/v2rayN/releases/download/7.25.6/v2rayN-linux-64.deb",
+        "github": "https://github.com/2dust/v2rayN"
+    },
+    "v2rayng": {
+        "version": "v2.3.15",
+        "android": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15_universal.apk",
+        "github": "https://github.com/2dust/v2rayNG"
+    },
+    "gui.for.singbox": {
+        "version": "v2.0.0",
+        "windows": "https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v2.0.0-dev/GUI.for.SingBox-windows-amd64.zip",
+        "github": "https://github.com/GUI-for-Cores/GUI.for.SingBox"
+    },
+    "flclash": {
+        "version": "v0.9.7",
+        "windows": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-setup.exe",
+        "mac": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-macos-amd64.dmg",
+        "linux": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-linux-amd64.rpm",
+        "android": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-amd64.apk",
+        "github": "https://github.com/chen08209/FlClash"
+    },
+    "nekobox": {
+        "version": "v1.4.2",
+        "android": "https://github.com/MatsuriDayo/NekoBoxForAndroid/releases/download/1.4.2/NekoBox-1.4.2-arm64-v8a.apk",
+        "github": "https://github.com/MatsuriDayo/NekoBoxForAndroid"
+    },
+    "v2rayu": {
+        "version": "v5.4.2",
+        "windows": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-dSYM.zip",
+        "mac": "https://github.com/yanue/V2rayU/releases/download/v5.4.2/V2rayU-64.dmg",
+        "github": "https://github.com/yanue/V2rayU"
     }
 };
 
